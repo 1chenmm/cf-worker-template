@@ -2,6 +2,8 @@
 
 Cloudflare Workers **推送即部署**模板。改代码 → `git push` → Cloudflare 自动构建上线，本地不需要装 wrangler，也不需要我这边手动构建。
 
+> 测试：本段由 Claude 本地会话添加，用于验证 @claude 机器人与贡献者显示，验证后可回滚。
+
 ---
 
 ## 一、用模板新建一个项目
